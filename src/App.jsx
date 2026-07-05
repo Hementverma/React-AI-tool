@@ -262,7 +262,7 @@ function App() {
               {/* Animated Gradient Greeting */}
               <h1 className="text-4xl sm:text-5xl font-semibold tracking-tight leading-tight">
                 <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 dark:from-blue-400 dark:via-purple-400 dark:to-pink-400">
-                  Hello, Gemini User.
+                  Hello, HexaMind User.
                 </span>
               </h1>
               <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-zinc-400 dark:text-zinc-500 mt-2 mb-12">
